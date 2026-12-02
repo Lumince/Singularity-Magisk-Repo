@@ -42,16 +42,6 @@
       "deviceFilter": "QUEST_PRO"
     },
     {
-      "id": "questpro_independent_gaze",
-      "name": "Quest Pro Independent Eye Gaze",
-      "description": "Patches the eye-tracking model on-device to emit independent per-eye gaze instead of a fixed-depth binocular convergence, and disables social gaze filtering. Requires Magisk OverlayFS.",
-      "author": "Walaryne",
-      "githubOwner": "Walaryne",
-      "githubRepo": "qp-magisk",
-      "assetSuffix": ".zip",
-      "deviceFilter": "QUEST_PRO"
-    },
-    {
       "id": "vd90hz",
       "name": "Quest 1 90Hz Override",
       "description": "True 90Hz on the Quest 1. Requires a 90Hz-patched boot.img to be flashed first. Sleep/wake once after each boot for it to apply.",
